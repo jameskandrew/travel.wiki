@@ -1,10 +1,10 @@
 THAILAND VISA EXEMPTION:
 
-https://london.thaiembassy.org/en/page/84498-faq?menu=5d6636cd15e39c3bd00072ef
+[VISA EXEMPTION FAQ]( https://london.thaiembassy.org/en/page/84498-faq?menu=5d6636cd15e39c3bd00072ef)
 
-https://london.thaiembassy.org/en/publicservice/how-to-apply-for-thailand-s-e-visa-stickerless?page=5d6636cd15e39c3bd00072dd&menu=5d6636cd15e39c3bd00072de
+[How to Apply for Thailand's E-Visa Stickerless](https://london.thaiembassy.org/en/publicservice/how-to-apply-for-thailand-s-e-visa-stickerless?page=5d6636cd15e39c3bd00072dd&menu=5d6636cd15e39c3bd00072de)
 
-https://www.google.com/maps/d/u/0/viewer?mid=1r81uyBYdMeM7A7W_-5L1pFWfsFQ&hl=en_US&ll=8.797017870895818%2C99.42114313437492&z=7
+[THAILAND IMMIGRATION OFFICES](https://www.google.com/maps/d/u/0/viewer?mid=1r81uyBYdMeM7A7W_-5L1pFWfsFQ&hl=en_US&ll=8.797017870895818%2C99.42114313437492&z=7)
 
 for EXEMPTION:
 - You currently get 30 days stamped in your passport when you arrive
